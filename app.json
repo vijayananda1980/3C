@@ -1,0 +1,4 @@
+{
+  "name": "chai-chutta-chit-chat",
+  "tables": ["crews", "members", "breaks", "replies", "messages", "plans", "plan_replies", "place_cache"]
+}
